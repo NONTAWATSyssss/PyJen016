@@ -3,6 +3,7 @@ pipeline {
 
     environment {
         VENV_DIR   = 'venv'
+        PATH       = "C:\\Users\\FourR\\AppData\\Local\\Python\\pythoncore-3.15-64;${env.PATH}"
         DEPLOY_DIR = 'D:\\Dev\\SAU\\class\\632218\\ws\\jenkins2'
     }
 
